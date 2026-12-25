@@ -1,0 +1,4 @@
+JSON.stringify({
+  expenses: (document.body.innerText || '').slice(0, 300).replace(/\n/g, ' | '),
+  bad: /NaN|Infinity|undefined/.test(document.body.innerText || ''),
+})

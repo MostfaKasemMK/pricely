@@ -1,0 +1,1 @@
+JSON.stringify({ callout: /مفيش سعر تحويل/.test(document.body.innerText), full: document.body.innerText.length })

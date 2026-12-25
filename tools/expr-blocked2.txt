@@ -1,0 +1,1 @@
+JSON.stringify({ head: (document.body.innerText || '').slice(0, 120).replace(/\n/g, ' | '), errors: window.__errors })

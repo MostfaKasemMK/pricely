@@ -1,0 +1,1 @@
+JSON.stringify({ banner: document.body.innerText.includes('مش بيحفظ حاجة'), head: (document.body.innerText || '').slice(0, 80).replace(/\n/g, ' | ') })
