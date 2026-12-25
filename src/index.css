@@ -1,0 +1,226 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ground: #f7f7f5;
+  --surface: #ffffff;
+  --ink: #171717;
+  --muted: #777777;
+  --accent: #5148e5;
+  --line: #eaeaea;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: rgb(var(--c-ground));
+  color: rgb(var(--c-ink));
+  font-family: var(--font-sans);
+  font-feature-settings: 'cv11', 'ss01';
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+html[dir='rtl'] body {
+  font-family: var(--font-arabic);
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+input[type='number']::-webkit-outer-spin-button,
+input[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+.tabnum {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum';
+}
+
+.numeral {
+  letter-spacing: -0.035em;
+  font-variant-numeric: tabular-nums;
+}
+
+.shell {
+  max-width: 520px;
+  margin: 0 auto;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: rgb(var(--c-ground));
+  position: relative;
+}
+
+.shell-wide {
+  max-width: 900px;
+}
+
+.page {
+  padding: 20px 20px calc(96px + env(safe-area-inset-bottom));
+}
+
+/* Wide screens: the app stops being a phone column. A rail on the inline-start
+   side carries the navigation, the page uses the rest of the width. Nothing
+   below 1024px changes: the phone layout stays a single column with the bar. */
+@media (min-width: 1024px) {
+  /* Only a shell that actually renders the rail becomes two columns. Screens
+     without navigation (welcome, onboarding, the printed quotation) stay one
+     column, otherwise their single child is squeezed into the rail's track. */
+  .shell {
+    max-width: 900px;
+    padding: 0 40px;
+  }
+  .shell-rail {
+    max-width: 1280px;
+    display: grid;
+    grid-template-columns: 232px minmax(0, 1fr);
+    gap: 40px;
+    padding: 0 40px;
+    align-items: start;
+  }
+  .shell-wide {
+    max-width: 1280px;
+  }
+  .page {
+    padding: 32px 0 56px;
+    max-width: 980px;
+    width: 100%;
+  }
+  .page-doc {
+    max-width: 860px;
+    margin: 0 auto;
+  }
+}
+
+@media (min-width: 1600px) {
+  .shell {
+    max-width: 980px;
+  }
+  .shell-rail {
+    max-width: 1440px;
+  }
+  .page {
+    max-width: 1120px;
+  }
+}
+
+.card {
+  border: 1px solid rgb(var(--c-border));
+  border-radius: 20px;
+}
+
+.hairline {
+  border-top: 1px solid rgb(var(--c-border));
+}
+
+.fade-in {
+  animation: fadeIn 0.28s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+.rise {
+  animation: rise 0.34s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(23, 23, 23, 0.32);
+  z-index: 50;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.sheet {
+  width: 100%;
+  max-width: 520px;
+  background: var(--surface);
+  border-radius: 26px 26px 0 0;
+  padding: 8px 20px calc(20px + env(safe-area-inset-bottom));
+  max-height: 88vh;
+  overflow-y: auto;
+  animation: sheetUp 0.3s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+@keyframes sheetUp {
+  from {
+    transform: translateY(24px);
+    opacity: 0.6;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+  body {
+    background: #fff;
+  }
+  .no-print {
+    display: none !important;
+  }
+  /* The app shell is a full-viewport column on screen. In print that height
+     spills onto a second, blank page, so the shell collapses to its content. */
+  html,
+  body,
+  .shell {
+    min-height: 0 !important;
+    height: auto !important;
+  }
+  .print-area {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+  .print-card {
+    border: none !important;
+    box-shadow: none !important;
+  }
+}
