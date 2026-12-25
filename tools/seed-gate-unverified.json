@@ -1,0 +1,780 @@
+{
+ "profile": {
+  "name": "مصطفى قاسم",
+  "country": "EG",
+  "currency": "EGP",
+  "specialization": "brand",
+  "yearsExperience": 12,
+  "level": "senior",
+  "monthlyExpenses": 7800,
+  "targetMonthlyIncome": 25000,
+  "monthlyHours": 176,
+  "billableHours": 90,
+  "currentHourlyRate": 200,
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+ },
+ "settings": {
+  "targetMargin": 0.35,
+  "minimumMargin": 0.15,
+  "premiumMultiplier": 1.35,
+  "overheadPct": 0,
+  "includedRevisions": 2,
+  "revisionRoundHours": 1.5,
+  "urgency": {
+   "enabled": true,
+   "thresholdDays": 14,
+   "maxPct": 0.25
+  },
+  "licenseMultipliers": {
+   "personal": 1,
+   "local": 1.1,
+   "regional": 1.2,
+   "global": 1.4,
+   "exclusive": 1.75
+  },
+  "complexityHourFactor": {
+   "simple": 0.75,
+   "medium": 1,
+   "complex": 1.5
+  },
+  "researchHourFactor": {
+   "none": 1,
+   "light": 1.05,
+   "standard": 1.15,
+   "deep": 1.3
+  },
+  "levelHourFactor": {
+   "junior": 1.3,
+   "mid": 1.1,
+   "senior": 1,
+   "expert": 0.9
+  },
+  "minSampleSize": 5,
+  "minConfidence": 0.5,
+  "quoteValidityDays": 0,
+  "paymentTerms": "",
+  "lang": "ar",
+  "adminPinHash": null,
+  "fx": {
+   "pair": "EGP-SAR",
+   "rate": null
+  },
+  "onboardingDone": true
+ },
+ "projects": [],
+ "quotes": [
+  {
+   "id": "qte_demo1",
+   "createdAt": "2026-12-18T10:00:00.000Z",
+   "updatedAt": "2026-12-18T10:00:00.000Z",
+   "input": {
+    "serviceId": "logo",
+    "model": "fixed",
+    "title": "",
+    "clientName": "",
+    "clientType": "small",
+    "currency": "EGP",
+    "quantity": 1,
+    "hours": 6,
+    "days": 0,
+    "months": 1,
+    "complexity": "medium",
+    "revisions": 2,
+    "license": "personal",
+    "materials": 0,
+    "equipment": 0,
+    "wastePct": 0,
+    "subcontract": 0,
+    "travel": 0,
+    "expenses": 0,
+    "riskPct": 0,
+    "deadlineDays": 30,
+    "taxPct": 0,
+    "discountPct": 0,
+    "notes": ""
+   },
+   "serviceName": {
+    "en": "Logo design",
+    "ar": "تصميم لوجو"
+   },
+   "categoryId": "creative",
+   "result": {
+    "currency": "EGP",
+    "model": "fixed",
+    "hourlyCost": 366.67,
+    "billableHours": 90,
+    "labourHours": 6,
+    "effectiveHourlyRate": 564.17,
+    "costLines": [
+     {
+      "key": "labour",
+      "amount": 2200,
+      "kind": "labour"
+     },
+     {
+      "key": "base_cost",
+      "amount": 2200,
+      "kind": "total"
+     }
+    ],
+    "baseCost": 2200,
+    "tiers": {
+     "minimum": {
+      "key": "minimum",
+      "price": 2200,
+      "profit": 0,
+      "margin": 0,
+      "markup": 0
+     },
+     "recommended": {
+      "key": "recommended",
+      "price": 3385,
+      "profit": 1185,
+      "margin": 0.3501,
+      "markup": 0.5386
+     },
+     "premium": {
+      "key": "premium",
+      "price": 4570,
+      "profit": 2370,
+      "margin": 0.5186,
+      "markup": 1.0773
+     }
+    },
+    "taxAmount": 0,
+    "discountAmount": 0,
+    "totalDue": 3385,
+    "assumptions": [],
+    "confidence": "high",
+    "warnings": []
+   },
+   "profileSnapshot": {
+    "name": "Demo",
+    "country": "EG",
+    "currency": "EGP",
+    "specialization": "brand",
+    "yearsExperience": 6,
+    "level": "senior",
+    "monthlyExpenses": 8000,
+    "targetMonthlyIncome": 25000,
+    "monthlyHours": 176,
+    "billableHours": 90,
+    "currentHourlyRate": 200,
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+   },
+   "settingsSnapshot": {
+    "targetMargin": 0.35,
+    "minimumMargin": 0.15,
+    "premiumMultiplier": 1.35,
+    "overheadPct": 0,
+    "includedRevisions": 2,
+    "revisionRoundHours": 1.5,
+    "urgency": {
+     "enabled": true,
+     "thresholdDays": 14,
+     "maxPct": 0.25
+    },
+    "licenseMultipliers": {
+     "personal": 1,
+     "local": 1.1,
+     "regional": 1.2,
+     "global": 1.4,
+     "exclusive": 1.75
+    },
+    "complexityHourFactor": {
+     "simple": 0.75,
+     "medium": 1,
+     "complex": 1.5
+    },
+    "researchHourFactor": {
+     "none": 1,
+     "light": 1.05,
+     "standard": 1.15,
+     "deep": 1.3
+    },
+    "levelHourFactor": {
+     "junior": 1.3,
+     "mid": 1.1,
+     "senior": 1,
+     "expert": 0.9
+    },
+    "minSampleSize": 5,
+    "minConfidence": 0.5,
+    "quoteValidityDays": 0,
+    "paymentTerms": "",
+    "lang": "ar",
+    "adminPinHash": null,
+    "fx": {
+     "pair": "EGP-SAR",
+     "rate": null
+    },
+    "onboardingDone": false
+   },
+   "status": "completed",
+   "quotedPrice": null,
+   "acceptedPrice": null,
+   "paidAmount": 3385,
+   "actualHours": null,
+   "demo": true,
+   "quoteNumber": "PRC-202612-001"
+  },
+  {
+   "id": "qte_demo2",
+   "createdAt": "2026-12-12T10:00:00.000Z",
+   "updatedAt": "2026-12-12T10:00:00.000Z",
+   "input": {
+    "serviceId": "logo",
+    "model": "fixed",
+    "title": "",
+    "clientName": "",
+    "clientType": "small",
+    "currency": "EGP",
+    "quantity": 1,
+    "hours": 6,
+    "days": 0,
+    "months": 1,
+    "complexity": "medium",
+    "revisions": 2,
+    "license": "personal",
+    "materials": 0,
+    "equipment": 0,
+    "wastePct": 0,
+    "subcontract": 0,
+    "travel": 0,
+    "expenses": 0,
+    "riskPct": 0,
+    "deadlineDays": 30,
+    "taxPct": 0,
+    "discountPct": 0,
+    "notes": ""
+   },
+   "serviceName": {
+    "en": "Logo design",
+    "ar": "تصميم لوجو"
+   },
+   "categoryId": "creative",
+   "result": {
+    "currency": "EGP",
+    "model": "fixed",
+    "hourlyCost": 366.67,
+    "billableHours": 90,
+    "labourHours": 6,
+    "effectiveHourlyRate": 564.17,
+    "costLines": [
+     {
+      "key": "labour",
+      "amount": 2200,
+      "kind": "labour"
+     },
+     {
+      "key": "base_cost",
+      "amount": 2200,
+      "kind": "total"
+     }
+    ],
+    "baseCost": 2200,
+    "tiers": {
+     "minimum": {
+      "key": "minimum",
+      "price": 2200,
+      "profit": 0,
+      "margin": 0,
+      "markup": 0
+     },
+     "recommended": {
+      "key": "recommended",
+      "price": 3385,
+      "profit": 1185,
+      "margin": 0.3501,
+      "markup": 0.5386
+     },
+     "premium": {
+      "key": "premium",
+      "price": 4570,
+      "profit": 2370,
+      "margin": 0.5186,
+      "markup": 1.0773
+     }
+    },
+    "taxAmount": 0,
+    "discountAmount": 0,
+    "totalDue": 3385,
+    "assumptions": [],
+    "confidence": "high",
+    "warnings": []
+   },
+   "profileSnapshot": {
+    "name": "Demo",
+    "country": "EG",
+    "currency": "EGP",
+    "specialization": "brand",
+    "yearsExperience": 6,
+    "level": "senior",
+    "monthlyExpenses": 8000,
+    "targetMonthlyIncome": 25000,
+    "monthlyHours": 176,
+    "billableHours": 90,
+    "currentHourlyRate": 200,
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+   },
+   "settingsSnapshot": {
+    "targetMargin": 0.35,
+    "minimumMargin": 0.15,
+    "premiumMultiplier": 1.35,
+    "overheadPct": 0,
+    "includedRevisions": 2,
+    "revisionRoundHours": 1.5,
+    "urgency": {
+     "enabled": true,
+     "thresholdDays": 14,
+     "maxPct": 0.25
+    },
+    "licenseMultipliers": {
+     "personal": 1,
+     "local": 1.1,
+     "regional": 1.2,
+     "global": 1.4,
+     "exclusive": 1.75
+    },
+    "complexityHourFactor": {
+     "simple": 0.75,
+     "medium": 1,
+     "complex": 1.5
+    },
+    "researchHourFactor": {
+     "none": 1,
+     "light": 1.05,
+     "standard": 1.15,
+     "deep": 1.3
+    },
+    "levelHourFactor": {
+     "junior": 1.3,
+     "mid": 1.1,
+     "senior": 1,
+     "expert": 0.9
+    },
+    "minSampleSize": 5,
+    "minConfidence": 0.5,
+    "quoteValidityDays": 0,
+    "paymentTerms": "",
+    "lang": "ar",
+    "adminPinHash": null,
+    "fx": {
+     "pair": "EGP-SAR",
+     "rate": null
+    },
+    "onboardingDone": false
+   },
+   "status": "quoted",
+   "quotedPrice": null,
+   "acceptedPrice": null,
+   "paidAmount": null,
+   "actualHours": null,
+   "demo": true,
+   "quoteNumber": "PRC-202612-002"
+  },
+  {
+   "id": "qte_demo3",
+   "createdAt": "2026-12-06T10:00:00.000Z",
+   "updatedAt": "2026-12-06T10:00:00.000Z",
+   "input": {
+    "serviceId": "logo",
+    "model": "fixed",
+    "title": "",
+    "clientName": "",
+    "clientType": "small",
+    "currency": "EGP",
+    "quantity": 1,
+    "hours": 6,
+    "days": 0,
+    "months": 1,
+    "complexity": "medium",
+    "revisions": 2,
+    "license": "personal",
+    "materials": 0,
+    "equipment": 0,
+    "wastePct": 0,
+    "subcontract": 0,
+    "travel": 0,
+    "expenses": 0,
+    "riskPct": 0,
+    "deadlineDays": 30,
+    "taxPct": 0,
+    "discountPct": 0,
+    "notes": ""
+   },
+   "serviceName": {
+    "en": "Logo design",
+    "ar": "تصميم لوجو"
+   },
+   "categoryId": "creative",
+   "result": {
+    "currency": "EGP",
+    "model": "fixed",
+    "hourlyCost": 366.67,
+    "billableHours": 90,
+    "labourHours": 6,
+    "effectiveHourlyRate": 564.17,
+    "costLines": [
+     {
+      "key": "labour",
+      "amount": 2200,
+      "kind": "labour"
+     },
+     {
+      "key": "base_cost",
+      "amount": 2200,
+      "kind": "total"
+     }
+    ],
+    "baseCost": 2200,
+    "tiers": {
+     "minimum": {
+      "key": "minimum",
+      "price": 2200,
+      "profit": 0,
+      "margin": 0,
+      "markup": 0
+     },
+     "recommended": {
+      "key": "recommended",
+      "price": 3385,
+      "profit": 1185,
+      "margin": 0.3501,
+      "markup": 0.5386
+     },
+     "premium": {
+      "key": "premium",
+      "price": 4570,
+      "profit": 2370,
+      "margin": 0.5186,
+      "markup": 1.0773
+     }
+    },
+    "taxAmount": 0,
+    "discountAmount": 0,
+    "totalDue": 3385,
+    "assumptions": [],
+    "confidence": "high",
+    "warnings": []
+   },
+   "profileSnapshot": {
+    "name": "Demo",
+    "country": "EG",
+    "currency": "EGP",
+    "specialization": "brand",
+    "yearsExperience": 6,
+    "level": "senior",
+    "monthlyExpenses": 8000,
+    "targetMonthlyIncome": 25000,
+    "monthlyHours": 176,
+    "billableHours": 90,
+    "currentHourlyRate": 200,
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+   },
+   "settingsSnapshot": {
+    "targetMargin": 0.35,
+    "minimumMargin": 0.15,
+    "premiumMultiplier": 1.35,
+    "overheadPct": 0,
+    "includedRevisions": 2,
+    "revisionRoundHours": 1.5,
+    "urgency": {
+     "enabled": true,
+     "thresholdDays": 14,
+     "maxPct": 0.25
+    },
+    "licenseMultipliers": {
+     "personal": 1,
+     "local": 1.1,
+     "regional": 1.2,
+     "global": 1.4,
+     "exclusive": 1.75
+    },
+    "complexityHourFactor": {
+     "simple": 0.75,
+     "medium": 1,
+     "complex": 1.5
+    },
+    "researchHourFactor": {
+     "none": 1,
+     "light": 1.05,
+     "standard": 1.15,
+     "deep": 1.3
+    },
+    "levelHourFactor": {
+     "junior": 1.3,
+     "mid": 1.1,
+     "senior": 1,
+     "expert": 0.9
+    },
+    "minSampleSize": 5,
+    "minConfidence": 0.5,
+    "quoteValidityDays": 0,
+    "paymentTerms": "",
+    "lang": "ar",
+    "adminPinHash": null,
+    "fx": {
+     "pair": "EGP-SAR",
+     "rate": null
+    },
+    "onboardingDone": false
+   },
+   "status": "accepted",
+   "quotedPrice": null,
+   "acceptedPrice": null,
+   "paidAmount": null,
+   "actualHours": null,
+   "demo": true,
+   "quoteNumber": "PRC-202612-003"
+  },
+  {
+   "id": "qte_demo4",
+   "createdAt": "2026-12-02T10:00:00.000Z",
+   "updatedAt": "2026-12-02T10:00:00.000Z",
+   "input": {
+    "serviceId": "logo",
+    "model": "fixed",
+    "title": "",
+    "clientName": "",
+    "clientType": "small",
+    "currency": "EGP",
+    "quantity": 1,
+    "hours": 6,
+    "days": 0,
+    "months": 1,
+    "complexity": "medium",
+    "revisions": 2,
+    "license": "personal",
+    "materials": 0,
+    "equipment": 0,
+    "wastePct": 0,
+    "subcontract": 0,
+    "travel": 0,
+    "expenses": 0,
+    "riskPct": 0,
+    "deadlineDays": 30,
+    "taxPct": 0,
+    "discountPct": 0,
+    "notes": ""
+   },
+   "serviceName": {
+    "en": "Logo design",
+    "ar": "تصميم لوجو"
+   },
+   "categoryId": "creative",
+   "result": {
+    "currency": "EGP",
+    "model": "fixed",
+    "hourlyCost": 366.67,
+    "billableHours": 90,
+    "labourHours": 6,
+    "effectiveHourlyRate": 564.17,
+    "costLines": [
+     {
+      "key": "labour",
+      "amount": 2200,
+      "kind": "labour"
+     },
+     {
+      "key": "base_cost",
+      "amount": 2200,
+      "kind": "total"
+     }
+    ],
+    "baseCost": 2200,
+    "tiers": {
+     "minimum": {
+      "key": "minimum",
+      "price": 2200,
+      "profit": 0,
+      "margin": 0,
+      "markup": 0
+     },
+     "recommended": {
+      "key": "recommended",
+      "price": 3385,
+      "profit": 1185,
+      "margin": 0.3501,
+      "markup": 0.5386
+     },
+     "premium": {
+      "key": "premium",
+      "price": 4570,
+      "profit": 2370,
+      "margin": 0.5186,
+      "markup": 1.0773
+     }
+    },
+    "taxAmount": 0,
+    "discountAmount": 0,
+    "totalDue": 3385,
+    "assumptions": [],
+    "confidence": "high",
+    "warnings": []
+   },
+   "profileSnapshot": {
+    "name": "Demo",
+    "country": "EG",
+    "currency": "EGP",
+    "specialization": "brand",
+    "yearsExperience": 6,
+    "level": "senior",
+    "monthlyExpenses": 8000,
+    "targetMonthlyIncome": 25000,
+    "monthlyHours": 176,
+    "billableHours": 90,
+    "currentHourlyRate": 200,
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+   },
+   "settingsSnapshot": {
+    "targetMargin": 0.35,
+    "minimumMargin": 0.15,
+    "premiumMultiplier": 1.35,
+    "overheadPct": 0,
+    "includedRevisions": 2,
+    "revisionRoundHours": 1.5,
+    "urgency": {
+     "enabled": true,
+     "thresholdDays": 14,
+     "maxPct": 0.25
+    },
+    "licenseMultipliers": {
+     "personal": 1,
+     "local": 1.1,
+     "regional": 1.2,
+     "global": 1.4,
+     "exclusive": 1.75
+    },
+    "complexityHourFactor": {
+     "simple": 0.75,
+     "medium": 1,
+     "complex": 1.5
+    },
+    "researchHourFactor": {
+     "none": 1,
+     "light": 1.05,
+     "standard": 1.15,
+     "deep": 1.3
+    },
+    "levelHourFactor": {
+     "junior": 1.3,
+     "mid": 1.1,
+     "senior": 1,
+     "expert": 0.9
+    },
+    "minSampleSize": 5,
+    "minConfidence": 0.5,
+    "quoteValidityDays": 0,
+    "paymentTerms": "",
+    "lang": "ar",
+    "adminPinHash": null,
+    "fx": {
+     "pair": "EGP-SAR",
+     "rate": null
+    },
+    "onboardingDone": false
+   },
+   "status": "draft",
+   "quotedPrice": null,
+   "acceptedPrice": null,
+   "paidAmount": null,
+   "actualHours": null,
+   "demo": true,
+   "quoteNumber": "PRC-202612-004"
+  }
+ ],
+ "clients": [
+  {
+   "id": "cl_demo1",
+   "name": "نور الدين",
+   "company": "Cairo Design Week",
+   "email": "nour@example.com",
+   "phone": "+201000000001",
+   "type": "small",
+   "currency": "EGP",
+   "notes": "",
+   "createdAt": "2026-11-02T10:00:00.000Z",
+   "updatedAt": "2026-11-02T10:00:00.000Z"
+  },
+  {
+   "id": "cl_demo2",
+   "name": "Mona Adel",
+   "company": "Nahda Studio",
+   "email": "mona@example.com",
+   "phone": "+201000000002",
+   "type": "startup",
+   "currency": "EGP",
+   "notes": "",
+   "createdAt": "2026-11-20T10:00:00.000Z",
+   "updatedAt": "2026-11-20T10:00:00.000Z"
+  }
+ ],
+ "expenses": [
+  {
+   "id": "exp_demo1",
+   "label": "Adobe + Figma",
+   "amount": 1800,
+   "currency": "EGP",
+   "category": "software",
+   "date": "2026-12-01",
+   "recurring": true,
+   "notes": "",
+   "createdAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+   "id": "exp_demo2",
+   "label": "إيجار المكتب",
+   "amount": 6000,
+   "currency": "EGP",
+   "category": "rent",
+   "date": "2026-12-01",
+   "recurring": true,
+   "notes": "",
+   "createdAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+   "id": "exp_demo3",
+   "label": "كاميرا جديدة",
+   "amount": 22000,
+   "currency": "EGP",
+   "category": "equipment",
+   "date": "2026-11-15",
+   "recurring": false,
+   "notes": "",
+   "createdAt": "2026-11-15T09:00:00.000Z"
+  }
+ ],
+ "taxonomy": null,
+ "benchmarks": [
+  {
+   "id": "bm_test",
+   "country": "EG",
+   "city": "",
+   "model": "fixed",
+   "sourceType": "survey",
+   "currency": "EGP",
+   "service": "logo",
+   "level": "any",
+   "segment": "any",
+   "minPrice": 8000,
+   "medianPrice": 12000,
+   "maxPrice": 18000,
+   "sourceUrl": "https://example.com/survey-2026",
+   "collectedAt": "2026-12-01",
+   "verifiedAt": null,
+   "sampleSize": 12,
+   "confidence": 0.8,
+   "methodology": "Survey of Egyptian studios",
+   "createdAt": "2026-12-02T00:00:00.000Z",
+   "updatedAt": "2026-12-02T00:00:00.000Z"
+  }
+ ],
+ "audit": [],
+ "feedback": []
+}

@@ -1,0 +1,59 @@
+{
+  "settings": {
+    "targetMargin": 0.35,
+    "minimumMargin": 0.15,
+    "premiumMultiplier": 1.35,
+    "overheadPct": 0,
+    "includedRevisions": 2,
+    "revisionRoundHours": 1.5,
+    "urgency": {
+      "enabled": true,
+      "thresholdDays": 14,
+      "maxPct": 0.25
+    },
+    "licenseMultipliers": {
+      "personal": 1,
+      "local": 1.1,
+      "regional": 1.2,
+      "global": 1.4,
+      "exclusive": 1.75
+    },
+    "complexityHourFactor": {
+      "simple": 0.75,
+      "medium": 1,
+      "complex": 1.5
+    },
+    "researchHourFactor": {
+      "none": 1,
+      "light": 1.05,
+      "standard": 1.15,
+      "deep": 1.3
+    },
+    "levelHourFactor": {
+      "junior": 1.3,
+      "mid": 1.1,
+      "senior": 1,
+      "expert": 0.9
+    },
+    "minSampleSize": 5,
+    "minConfidence": 0.5,
+    "quoteValidityDays": 0,
+    "paymentTerms": "",
+    "lang": "ar",
+    "adminPinHash": null,
+    "fx": {
+      "pair": "EGP-SAR",
+      "rate": null
+    },
+    "onboardingDone": false
+  },
+  "profile": null,
+  "projects": [],
+  "quotes": [],
+  "clients": [],
+  "expenses": [],
+  "benchmarks": [],
+  "audit": [],
+  "feedback": [],
+  "taxonomy": null
+}
